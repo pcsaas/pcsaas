@@ -84,11 +84,6 @@ PCSaas helps freelancers, creators, and small businesses **stop overpaying for s
 
 ## 🤝 Follow PCSaaS
 
-- Website: [pcsaas.com](https://pcsaas.com)
-- YouTube: [@pcsaas](https://www.youtube.com/@pcsaas)
-- LinkedIn: [PC Saas](https://www.linkedin.com/company/pc-saas)
-- X: [@pcsaas](https://x.com/pcsaas)
-- Pinterest: [pcsaas3](https://www.pinterest.com/pcsaas3/)
-- Tumblr: [pcsaas](https://www.tumblr.com/blog/pcsaas)
+🌐 [Website](https://pcsaas.com) · 📺 [YouTube](https://www.youtube.com/@pcsaas) · 💼 [LinkedIn](https://www.linkedin.com/company/pc-saas) · 🐦 [X](https://x.com/pcsaas) · 📌 [Pinterest](https://www.pinterest.com/pcsaas3/) · 📝 [Tumblr](https://www.tumblr.com/blog/pcsaas)
 
 *Affiliate disclosure: some links on this profile are affiliate links. If you buy through them, PCSaaS may earn a commission at no extra cost to you. Our reviews stay honest and independent either way.*
