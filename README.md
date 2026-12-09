@@ -82,8 +82,12 @@ PCSaas helps freelancers, creators, and small businesses **stop overpaying for s
 - 🌐 **[PCSaas Guides](https://pcsaas.github.io/)** — our latest review summaries, updated regularly
 - 🔒 **[Best VPN Services](https://github.com/pcsaas/best-vpn-services)** — the Top 10 VPN roundup for 2027
 
+<div align="center">
+
 ## 🤝 Follow PCSaaS
 
 🌐 [Website](https://pcsaas.com) · 📺 [YouTube](https://www.youtube.com/@pcsaas) · 💼 [LinkedIn](https://www.linkedin.com/company/pc-saas) · 🐦 [X](https://x.com/pcsaas) · 📌 [Pinterest](https://www.pinterest.com/pcsaas3/) · 📝 [Tumblr](https://www.tumblr.com/blog/pcsaas)
+
+</div>
 
 *Affiliate disclosure: some links on this profile are affiliate links. If you buy through them, PCSaaS may earn a commission at no extra cost to you. Our reviews stay honest and independent either way.*
